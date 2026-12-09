@@ -1,16 +1,6 @@
 {
-  "fetched": "2026-12-01T05:53:44+00:00",
+  "fetched": "2026-12-09T05:55:28+00:00",
   "events": [
-    {
-      "name": "Winter Derby",
-      "start": "2026-12-02",
-      "end": "2026-12-07",
-      "tag": null,
-      "track": null,
-      "classes": [
-        "Super Late Model"
-      ]
-    },
     {
       "name": "Chili Bowl",
       "start": "2026-12-15",
