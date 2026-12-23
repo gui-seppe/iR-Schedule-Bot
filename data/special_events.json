@@ -1,4 +1,325 @@
 {
-  "fetched": "2026-12-21T00:30:39+00:00",
-  "events": []
+  "fetched": "2026-12-23T01:28:34+00:00",
+  "events": [
+    {
+      "name": "iRacing ROAR",
+      "start": "2027-01-15",
+      "end": "2027-01-16",
+      "tag": null,
+      "track": null,
+      "classes": [
+        "LMP3 // Touring Cars // MX-5"
+      ]
+    },
+    {
+      "name": "Daytona 24",
+      "start": "2027-01-22",
+      "end": "2027-01-24",
+      "tag": "Team Event",
+      "track": null,
+      "classes": [
+        "GTP & HYP // LMP2 // GT3 (IMSA)"
+      ]
+    },
+    {
+      "name": "Daytona 500",
+      "start": "2027-02-17",
+      "end": "2027-02-22",
+      "tag": "Nascar Iracing Series",
+      "track": null,
+      "classes": [
+        "NASCAR Cup Series"
+      ]
+    },
+    {
+      "name": "Bathurst 12",
+      "start": "2027-02-26",
+      "end": "2027-02-28",
+      "tag": "Team Event",
+      "track": null,
+      "classes": [
+        "GT3 Class"
+      ]
+    },
+    {
+      "name": "Sebring 12HR",
+      "start": "2027-03-26",
+      "end": "2027-03-28",
+      "tag": "Team Event",
+      "track": null,
+      "classes": [
+        "GTP & HYP // LMP2 // GT3 (IMSA)"
+      ]
+    },
+    {
+      "name": "1989 Grand Prix of Ohio",
+      "start": "2027-04-09",
+      "end": "2027-04-10",
+      "tag": "Team Event",
+      "track": null,
+      "classes": [
+        "Nissan GTP // Audi 90"
+      ]
+    },
+    {
+      "name": "Nürburgring 24h",
+      "start": "2027-05-07",
+      "end": "2027-05-09",
+      "tag": "Team Event",
+      "track": null,
+      "classes": [
+        "GT3 // Porsche Cup // GT4 // TCR // MX-5"
+      ]
+    },
+    {
+      "name": "INDY 500",
+      "start": "2027-05-11",
+      "end": "2027-05-24",
+      "tag": null,
+      "track": "Indianapolis Motor Speedway",
+      "classes": [
+        "Dallara IR-18 INDYCAR"
+      ]
+    },
+    {
+      "name": "World 600",
+      "start": "2027-05-26",
+      "end": "2027-05-31",
+      "tag": "Nascar Iracing Series",
+      "track": null,
+      "classes": [
+        "NASCAR Cup Series"
+      ]
+    },
+    {
+      "name": "4 Hours at Thruxton",
+      "start": "2027-06-04",
+      "end": "2027-06-06",
+      "tag": "Team Event",
+      "track": null,
+      "classes": [
+        "Touring Cars"
+      ]
+    },
+    {
+      "name": "Watkins Glen 6 Hour",
+      "start": "2027-06-18",
+      "end": "2027-06-20",
+      "tag": "Team Event",
+      "track": null,
+      "classes": [
+        "GTP & HYP // LMP2 // GT3 (IMSA)"
+      ]
+    },
+    {
+      "name": "Firecracker 400",
+      "start": "2027-06-29",
+      "end": "2027-07-05",
+      "tag": null,
+      "track": null,
+      "classes": [
+        "1987 NASCAR Cup"
+      ]
+    },
+    {
+      "name": "Spa 24HR",
+      "start": "2027-07-09",
+      "end": "2027-07-11",
+      "tag": "Team Event",
+      "track": null,
+      "classes": [
+        "GT3 Class"
+      ]
+    },
+    {
+      "name": "Legends Summer Shootout",
+      "start": "2027-07-16",
+      "end": "2027-07-18",
+      "tag": "New Event",
+      "track": "Charlotte Motor Speedway – Legends Oval",
+      "classes": [
+        "Legends"
+      ]
+    },
+    {
+      "name": "Brickyard 400",
+      "start": "2027-07-21",
+      "end": "2027-07-26",
+      "tag": "Nascar Iracing Series",
+      "track": "Indianapolis Motor Speedway",
+      "classes": [
+        "NASCAR Cup Series"
+      ]
+    },
+    {
+      "name": "6 Hours Of Road America",
+      "start": "2027-07-30",
+      "end": "2027-08-01",
+      "tag": "Team Event",
+      "track": null,
+      "classes": [
+        "GTP & HYP // LMP2 // GT3 (IMSA)"
+      ]
+    },
+    {
+      "name": "Knoxville Nationals",
+      "start": "2027-08-03",
+      "end": "2027-08-08",
+      "tag": "Super Session",
+      "track": null,
+      "classes": [
+        "410 Winged Sprint Cars"
+      ]
+    },
+    {
+      "name": "Hungaroring 1000",
+      "start": "2027-08-13",
+      "end": "2027-08-14",
+      "tag": "Team Event",
+      "track": null,
+      "classes": [
+        "HPD // GT1 // GT2"
+      ]
+    },
+    {
+      "name": "Crandon Championship",
+      "start": "2027-08-17",
+      "end": "2027-08-22",
+      "tag": "Super Session",
+      "track": null,
+      "classes": [
+        "Pro 4 Off-Road Truck"
+      ]
+    },
+    {
+      "name": "Suzuka 1000km",
+      "start": "2027-08-27",
+      "end": "2027-08-29",
+      "tag": "Team Event",
+      "track": null,
+      "classes": [
+        "GT3 Class"
+      ]
+    },
+    {
+      "name": "Southern 500",
+      "start": "2027-09-01",
+      "end": "2027-09-06",
+      "tag": "Nascar Iracing Series",
+      "track": null,
+      "classes": [
+        "NASCAR Cup Series"
+      ]
+    },
+    {
+      "name": "Motorsports UK Silverstone 24 Hours",
+      "start": "2027-09-17",
+      "end": "2027-09-19",
+      "tag": "Team Event",
+      "track": null,
+      "classes": [
+        "GT3 Class \\\\ GT4 Class"
+      ]
+    },
+    {
+      "name": "Petit Le Mans",
+      "start": "2027-10-01",
+      "end": "2027-10-03",
+      "tag": "Team Event",
+      "track": null,
+      "classes": [
+        "GTP & HYP // LMP2 // GT3 (IMSA)"
+      ]
+    },
+    {
+      "name": "Bathurst 1000",
+      "start": "2027-10-15",
+      "end": "2027-10-17",
+      "tag": "Team Event",
+      "track": null,
+      "classes": [
+        "Supercars"
+      ]
+    },
+    {
+      "name": "iRacing FF1600 Festival",
+      "start": "2027-10-29",
+      "end": "2027-10-30",
+      "tag": null,
+      "track": null,
+      "classes": [
+        "Ray FF1600"
+      ]
+    },
+    {
+      "name": "SFL Mountain Showdown",
+      "start": "2027-11-05",
+      "end": "2027-11-07",
+      "tag": null,
+      "track": "Fuji Speedway",
+      "classes": [
+        "Super Formula Lights"
+      ]
+    },
+    {
+      "name": "Homestead Championship",
+      "start": "2027-11-10",
+      "end": "2027-11-15",
+      "tag": "Nascar Iracing Series",
+      "track": null,
+      "classes": [
+        "NASCAR Cup Series"
+      ]
+    },
+    {
+      "name": "SCCA Runoffs",
+      "start": "2027-11-16",
+      "end": "2027-11-20",
+      "tag": "Super Session",
+      "track": null,
+      "classes": [
+        "Classes TBD"
+      ]
+    },
+    {
+      "name": "992 Endurance Cup",
+      "start": "2027-11-26",
+      "end": "2027-11-28",
+      "tag": "Team Event",
+      "track": null,
+      "classes": [
+        "Porsche Cup 992.2"
+      ]
+    },
+    {
+      "name": "Winter Derby",
+      "start": "2027-12-01",
+      "end": "2027-12-06",
+      "tag": null,
+      "track": null,
+      "classes": [
+        "Super Late Model"
+      ]
+    },
+    {
+      "name": "THE Production Car Challenge @ViR",
+      "start": "2027-12-10",
+      "end": "2027-12-11",
+      "tag": "Team Event",
+      "track": null,
+      "classes": [
+        "Production Car Challenge Cars"
+      ]
+    },
+    {
+      "name": "Chili Bowl",
+      "start": "2027-12-14",
+      "end": "2027-12-19",
+      "tag": "Super Session",
+      "track": null,
+      "classes": [
+        "Dirt Midget"
+      ]
+    }
+  ]
 }
